@@ -30,6 +30,16 @@ Within this document, the word "state" will imply "text state" unless otherwise 
 
 A text state may be transformed into another different state by inserting additional text or removing text. These two fundamental transformations can be combined to form more complex transformations like replacing text or changing orders.
 
+## Properties of a State
+
+States may have certain properties which are useful to our logic. The different meanings of a state can be thought of as properties. The meaning of two different states may be identical.
+
+We can also have grammatical properties. A state may be a "grammatically correct full sentence", or a sentence fragment with certain other properties.
+
+These properties are what the logic of the system will be built around.
+
+There are also other properties of a state which aren't exactly meanings. "the house down the road" and "Massachusetts" are both physical locations, though they are not identical. They are also both nouns. We can form the two sentences "I went to the house down the road" and "I went to Massachusetts" by appending the locations to "I went to". By categorizing states by properties such as these, we can form useful hierarchies which allow us to set rules for large numbers of things at once.
+
 ## Meaning and Connotation
 
 Meaning is the essence of a text. It's what makes language useful. Between two people communicating, the meaning is hopefully objective to some degree, allowing information to be passed between their unique inner systems. I may like the color blue while you hate it, but when I say "blue" we both know what is implied by the symbol.
@@ -37,8 +47,6 @@ Meaning is the essence of a text. It's what makes language useful. Between two p
 Within the realm of meaning there can be subtler or grosser aspects. A connotation is a subtle meaning which augments a more general one. For example, "I am hungry" means the speaker has hunger, while "I am very hungry" means they have more hunger that the first, and "I am extremely hungry" even more so. In all three examples the speaker has hunger, but the all differ in their intensity. The connotation of "extremely" is greater than "very".
 
 Distinguishing between the more general "meaning" and the subtler "connotation" will be important for certain reasons. For instance, with a language translator a user may want to convey that they are hungry. Allowing the user to express that level of hunger with a range of intensities would be desirable, even if the user only input "I am hungry." The translator should give the user the option to qualify their hunger and give a detailed description of what those qualifiers connote.
-
-Exact meaning, which includes even subtle connotations, is a significant property of a state, and is what some logic of LangugeAnalyzer will be built around.
 
 ## Symmetry of Meaning.
 
@@ -58,7 +66,25 @@ These two sentences essentially mean exactly the same thing. Perhaps there is a 
 
 In terms of a language translator, both sentences should be interpreted the same way. Just because one is active and the other is passive does not mean the translation should follow this because the connotation of active and passive may be distinct in the target language. Furthermore, translating into English, the user should be able to choose between these two sentences, perhaps to rhyme words in a poem or for whatever reason.
 
-There may be symm
+## Grammar of a State
+
+A text state is not necessarily meaningful. It may be a random collection of words like "book fan onion run". The grammatical properties of a state are thus important. A noun has different grammatical properties than a verb, etc. These properties allow us to construct complex syntax, which have their own meanings, and so on and so forth.
+
+## Symmetry of Grammar
+
+Like meaning, we can transform states and still maintain grammatical properties.
+
+## Significance of Symmetry under Transformation
+
+Within mathematics and physics, symmetry implies the existence of rules or laws. These rules can be used to look at problems from different perspectives, and lets one work with new abstract concepts.
+
+Similarly, the symmetry of the properties of a text state under certain transformations implies more general patterns which one can use. If two different states have properties which are identical, we can create more general rules. This is extremely important when dealing with language because there may be millions of words and syntax, so by grouping them up into categories we can be more efficient and apply rules to large groups at once.
+
+Furthermore, this can help with editing the databases which hold the properties of a language. A user can start with a sentence with known properties, transform it, and enter the properties of the new state. It is very useful to know what properties have changed and what did not. Software can then logically determine with the help of the user how to add this abstract information to the existing database in the most general way possible.
+
+For instance, if we have "I went to the store", and know that it is a grammatically correct full sentence, we can change it to "I went to the park". If the database already knows that "store" is a noun, it may ask if "park" is a noun. The user will say yes, and the new unknown word will have information automatically added to it. The software could even create a list of example sentences using "park" and ask which make sense in order to determine if it is a noun without needing the user to know what "noun" means.
+
+Using the same example, the software could then insert a different noun into the pattern, yielding perhaps "I went to the philosophy". The user would say "that doesn't make sense" and the software could then utilize the properties of philosophy to systematically determine what categories apply and which do not. Thus, by using symmetry we can systematically extract useful abstract information applicable to the language systems via questions to someone who knows nothing about linguistics but is merely a competent speaker.
 
 
 
