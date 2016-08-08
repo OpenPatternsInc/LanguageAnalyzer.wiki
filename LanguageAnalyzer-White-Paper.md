@@ -16,6 +16,10 @@ Here are introduced definitions and concepts useful in discussing higher level a
 
 Some concepts are taken from mathematics and physics in order to form an exact logical system to work with.
 
+By using a well defined logical system we can approach language exactly and mitigate the need to develop new methods for each "irregular" part of language. Using the logical system we can normalize many different systems to work with the basic system. This is important for supporting a wide variety of languages which may have unique aspects.
+
+The meaning of sentences must be worked with objectively in order to allow for translation between languages which approach reality differently. This would include things like identifying the subjects, direct objects, etc.
+
 ## Text States
 
 A "text state" is essentially the "text" itself. "A man" can be thought of as a state, and it is not equal to the state "The man". For the purposes of completeness, "A man" is also different from "a man" due to the capitalization of "A". Similarly, the two states "A man." and "A man" are different due to the punctuation.
