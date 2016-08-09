@@ -30,7 +30,7 @@ This allows us to work generally with the concepts of capitalization and punctua
 
 Within this document, the word "state" will imply "text state" unless otherwise qualified.
 
-## Text Transformation
+### Text Transformation
 
 A text state may be transformed into another different state by inserting additional text or removing text. These two fundamental transformations can be combined to form more complex transformations like replacing text or changing orders.
 
