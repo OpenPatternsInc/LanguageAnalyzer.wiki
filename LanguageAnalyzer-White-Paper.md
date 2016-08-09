@@ -30,7 +30,7 @@ This allows us to work generally with the concepts of capitalization and punctua
 
 Within this document, the word "state" will imply "text state" unless otherwise qualified.
 
-### Text Transformation
+## Text Transformation
 
 A text state may be transformed into another different state by inserting additional text or removing text. These two fundamental transformations can be combined to form more complex transformations like replacing text or changing orders.
 
@@ -76,7 +76,7 @@ A text state is not necessarily meaningful. It may be a random collection of wor
 
 ## Symmetry of Grammar
 
-Like meaning, we can transform states and still maintain grammatical properties.
+Like meaning, we can transform states and still maintain grammatical properties. Grammatical properties are useful in determining whether a text is grammatically correct or not, and also in determining meaning. In fact, properties of grammar and meaning are of the same order within the system built around symmetry. A syntax is identified via grammatical patterns, and that syntax has a meaning.
 
 ## Significance of Symmetry under Transformation
 
@@ -89,6 +89,25 @@ Furthermore, this can help with editing the databases which hold the properties 
 For instance, if we have "I went to the store", and know that it is a grammatically correct full sentence, we can change it to "I went to the park". If the database already knows that "store" is a noun, it may ask if "park" is a noun. The user will say yes, and the new unknown word will have information automatically added to it. The software could even create a list of example sentences using "park" and ask which make sense in order to determine if it is a noun without needing the user to know what "noun" means.
 
 Using the same example, the software could then insert a different noun into the pattern, yielding perhaps "I went to the philosophy". The user would say "that doesn't make sense" and the software could then utilize the properties of philosophy to systematically determine what categories apply and which do not. Thus, by using symmetry we can systematically extract useful abstract information applicable to the language systems via questions to someone who knows nothing about linguistics but is merely a competent speaker.
+
+
+#Examples of Analysis
+
+Here we will go through analyses of sample English text states. We will start with an empty language database and build up elements as we go. For now we will ignore prefixes/suffixes/conjugations, capitalization and punctuation.
+
+## Starting from the basics
+
+Firstly, analysis will start by breaking the text into words, and inputting their possible properties. Let us take the text:
+
+    the elf falls
+
+Because we started with an empty database, the system will ask for a property of each word. First is "the", which we will say is an "article". Then for "elf" we can it is a "noun". Lastly we will enter the property "verb" for "falls". These properties are obviously quite general, but they are nonetheless factual.
+
+Next, we can give some properties to word combinations, or rather grammatical syntaxes. All of these word combinations will be _in order_ for the sake of simplicity. We can somehow select "the" and "elf", and choose to add a property to that combination, which we will call a "noun phrase". Then we can select the new grammatical property "noun phrase" and "falls" as a new combination, and give it the property of "clause".
+
+So far, these word properties and grammatical properties are correct, but still very general.
+
+
 
 
 
