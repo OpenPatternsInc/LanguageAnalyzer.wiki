@@ -103,9 +103,15 @@ Firstly, analysis will start by breaking the text into words, and inputting thei
 
 Because we started with an empty database, the system will ask for a property of each word. First is "the", which we will say is an "article". Then for "elf" we can it is a "noun". Lastly we will enter the property "verb" for "falls". These properties are obviously quite general, but they are nonetheless factual.
 
-Next, we can give some properties to word combinations, or rather grammatical syntaxes. All of these word combinations will be _in order_ for the sake of simplicity. We can somehow select "the" and "elf", and choose to add a property to that combination, which we will call a "noun phrase". Then we can select the new grammatical property "noun phrase" and "falls" as a new combination, and give it the property of "clause".
+Next, we can give some properties to word combinations, or rather grammatical syntaxes. All of these word combinations will be _in order_ for the sake of simplicity, and will not be altered by their surroundings. We can somehow select "the" and "elf", and choose to add a property to that combination, which we will call a "noun phrase". Then we can select the new grammatical property "noun phrase" and "falls" as a new combination, and give it the property of "clause".
 
-So far, these word properties and grammatical properties are correct, but still very general.
+So far, these word properties and grammatical properties are correct, but still very general. Now we will transform the state to:
+
+    an elf falls
+
+Immediately, the system will not recognize "an". Because "an" has no properties yet, or rather no restrictions in its use, it can go through the database and find potential properties. It knows that an "article" and a "noun" can combine to form a "noun phrase", so it can suggest the property of "article" for potential confirmation. "an" is indeed an article and so we can confirm. The system could then ask if the text "an elf" is a noun phrase, which we can also confirm.
+
+
 
 
 
